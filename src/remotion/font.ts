@@ -1,8 +1,2 @@
-import { loadFont } from "@remotion/google-fonts/NotoSansDevanagari";
-
-export function getHindiFontFamily() {
-  if (typeof document === "undefined") {
-    return "Noto Sans Devanagari, sans-serif";
-  }
-  return loadFont().fontFamily;
-}
+/** Shared video fonts — loaded via Google Fonts in index.html */
+export const HINDI_FONT = '"Noto Sans Devanagari", Outfit, sans-serif';

@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import type { LyricLine } from "@/lib/parseLrc";
 import { getTheme, type ThemeId } from "@/lib/themes";
-import { getHindiFontFamily } from "./font";
+import { HINDI_FONT } from "./font";
 import {
   AnimatedWaveform,
   IntroCard,
@@ -31,7 +31,7 @@ export const PodcastVideo: React.FC<PodcastVideoProps> = ({
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const theme = getTheme(themeId);
-  const fontFamily = getHindiFontFamily();
+  const fontFamily = HINDI_FONT;
   const timeMs = (frame / fps) * 1000;
   const outroStart = durationInFrames - OUTRO_FRAMES;
 

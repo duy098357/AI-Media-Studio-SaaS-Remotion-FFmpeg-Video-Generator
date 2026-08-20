@@ -7,7 +7,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import type { StudioTheme } from "@/lib/themes";
-import { getHindiFontFamily } from "./font";
+import { HINDI_FONT } from "./font";
 
 export const INTRO_FRAMES = 75;
 export const OUTRO_FRAMES = 72;
@@ -111,7 +111,7 @@ export const IntroCard: React.FC<{
         opacity: fade,
         justifyContent: "center",
         alignItems: "center",
-        fontFamily: getHindiFontFamily(),
+        fontFamily: HINDI_FONT,
       }}
     >
       <div
@@ -156,7 +156,7 @@ export const OutroCard: React.FC<{ theme: StudioTheme; title?: string }> = ({
         background: `linear-gradient(160deg, ${theme.background}, ${theme.backgroundAlt})`,
         justifyContent: "center",
         alignItems: "center",
-        fontFamily: getHindiFontFamily(),
+        fontFamily: HINDI_FONT,
       }}
     >
       <div style={{ transform: `scale(${0.9 + enter * 0.1})`, textAlign: "center" }}>

@@ -8,7 +8,7 @@ import {
 } from "remotion";
 import { SLIDE_DECK } from "@/lib/samples";
 import { getTheme, type ThemeId } from "@/lib/themes";
-import { getHindiFontFamily } from "./font";
+import { HINDI_FONT } from "./font";
 import { IntroCard, INTRO_FRAMES, OutroCard, OUTRO_FRAMES, StudioWatermark } from "./shared";
 
 export const SLIDE_DURATION = 90;
@@ -25,7 +25,7 @@ export const SlideVideo: React.FC<SlideVideoProps> = ({
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const theme = getTheme(themeId);
-  const fontFamily = getHindiFontFamily();
+  const fontFamily = HINDI_FONT;
   const outroStart = durationInFrames - OUTRO_FRAMES;
 
   if (frame < INTRO_FRAMES) {
